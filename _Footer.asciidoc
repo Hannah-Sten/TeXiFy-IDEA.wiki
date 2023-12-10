@@ -1,1 +1,1 @@
-TeXiFy IDEA // LaTeX support for the IntelliJ platform by JetBrains.
+This documentation has moved to https://hannah-sten.github.io/TeXiFy-IDEA

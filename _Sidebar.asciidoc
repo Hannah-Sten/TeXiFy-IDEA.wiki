@@ -1,7 +1,1 @@
-link:Home[Home]
-
-link:Features[Features]
-
-link:Troubleshooting[Troubleshooting]
-
-link:Contributing[Contributing to the wiki]
+This documentation has moved to https://hannah-sten.github.io/TeXiFy-IDEA

@@ -1,3 +1,1 @@
-== Icons
-
-image::https://raw.githubusercontent.com/wiki/Hannah-Sten/TeXiFy-IDEA/figures/icons.png[]
+This documentation has moved to https://hannah-sten.github.io/TeXiFy-IDEA

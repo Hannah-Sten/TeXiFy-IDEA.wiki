@@ -1,1 +1,1 @@
-See https://github.com/Hannah-Sten/TeXiFy-IDEA/pull/926
+This documentation has moved to https://hannah-sten.github.io/TeXiFy-IDEA
